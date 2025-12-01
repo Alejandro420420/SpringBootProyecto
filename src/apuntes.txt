@@ -1,0 +1,1 @@
+Desactivar Thymeleaf para el problema 500 
